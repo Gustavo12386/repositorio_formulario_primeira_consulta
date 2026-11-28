@@ -265,7 +265,16 @@ textarea {
 
 @media screen and (min-width: 744px) and (max-width: 1440px) {
     .consultform{       
-      transform: translateX(7vh);
+      transform: translateX(15vh);
+    }
+    .consultform input{
+      width: 75%
+    }
+     .consultform select{
+      width: 75%
+    }
+     .consultform textarea{
+      width: 75%
     }
      .question{
       font-weight: 600;

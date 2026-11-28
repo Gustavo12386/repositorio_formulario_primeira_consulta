@@ -299,6 +299,12 @@ h3 {
   .paymentform{
     transform: translateX(-40vh);
   }
+  .paymentform input{
+    width: 75%;
+  }
+  .paymentSummary{
+    width: 75%;
+  }
   .btn-coupon{
     width: 20%;     
   }
