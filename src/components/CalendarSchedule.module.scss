@@ -1,0 +1,66 @@
+$main-font: 'Marcellus', serif;
+$font-secondary: 'Quicksand', sans-serif;
+$color-field: #ffffff;
+$color-title: #d77b5e;
+$color-text: #171412;
+$button-color: #401b0e;
+
+.container {
+  width: 100%;
+  max-width: 280px;
+  margin: 15px auto;
+}
+
+.miniCalendar {
+  --rdp-day-width: 32px;
+  --rdp-day-height: 50px;
+  --rdp-day_button-width: 30px;
+  --rdp-day_button-height: 30px;
+  --rdp-day_button-border-radius: 40%;
+  font-size: 12px;
+  font-family: $font-secondary;
+  margin: 0 auto;
+}
+
+.available {
+  background-color: #dcefe5 !important;
+  color: #216b43 !important;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+.hours {
+  margin-top: 12px;
+
+  h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+}
+
+.hoursList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  span {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #f1f1f1;
+    font-size: 12px;
+  }
+}
+
+button{
+  background-color: $button-color;
+  color: $color-field;
+  border: none;
+  padding: 10px 20px;
+  font-family: $font-secondary;
+  font-weight: 500;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+  position: relative;  
+  bottom: 20px;  
+}

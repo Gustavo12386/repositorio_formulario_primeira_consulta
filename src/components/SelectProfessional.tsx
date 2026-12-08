@@ -1,10 +1,13 @@
 import styles from './SelectProfessional.module.scss'
 import especialidades from "../services/especialidades.json";
 import { useNavigate } from 'react-router-dom';
+import CalendarSchedule from './CalendarSchedule';
+import { useState } from 'react';
 
 function SelectProfessional() { 
 
     const navigate = useNavigate();
+    const [showAvailability, setShowAvailability] = useState(false);
 
     const handleSelectProfessional = (especialidade) => {
 
@@ -13,8 +16,8 @@ function SelectProfessional() {
       &especializationName=${especialidade.especializationName}`
     );
 
-  }; 
-
+  };     
+ 
    return (   
     <>  
       <h1 className={styles.title}>Escolha o Profissional e a Especialidade que você deseja realizar o atendimento online</h1>   
@@ -32,13 +35,21 @@ function SelectProfessional() {
                      </div> 
                      <div className={styles.price}>
                         <p className={styles.text}>Valor da Consulta: R${especialidade.especializationValue}</p>
-                     </div> 
-                     <div className={styles.professionalHours}>
-                        <p className={styles.text}>Horários Disponíveis: 08:00 - 12:00, 13:00 - 17:00</p>
-                     </div>             
-                     <div className={styles.professionalDates}>     
-                     <p className={styles.text}>Datas Disponíveis: 01/01/2023, 02/01/2023, 03/01/2023</p>          
-                     </div>    
+                     </div>                   
+                     {showAvailability && (
+                        <CalendarSchedule
+                           availability={especialidade.availability ?? []}
+                        />
+                     )}
+                     <button
+                        type="button"
+                        className={styles.buttonAvailability}
+                        onClick={() => setShowAvailability(!showAvailability)}
+                        >
+                        {showAvailability
+                           ? "Ocultar disponibilidade"
+                           : "Mostrar disponibilidade"}
+                        </button>
                      <div className={styles.divbutton}>
                         <button
                         className={styles.buttonchoice}
