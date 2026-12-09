@@ -4,56 +4,72 @@
     "professionalName": "Tássia Lima",
     "Image": "../../public/assets/Ta.jpg",
     "especializationName": "Psicologia",
-    "especializationValue": 141.41
+    "especializationValue": 141.41,
+    "date": "2026-12-24",
+    "hours": ["08:00", "09:00"]
   },
   {
     "especializationId": "63e13ebc-2a99-4fdb-8721-4dbf784868da",
     "professionalName": "Marluce Ferreira",
     "Image": "../../public/assets/Marcluce Ferreira.jpg",
     "especializationName": "Psicologia",
-    "especializationValue": 141.41
+    "especializationValue": 141.41,
+    "date": "2026-12-24",
+    "hours": ["08:00", "09:00"]
   },
   {
     "especializationId": "0ae25164-7482-43ea-80f6-79ec6939964",
     "professionalName": "Ana Clara",
     "Image": "../../public/assets/AnaClara.jpg",
     "especializationName": "Nutrição",
-    "especializationValue": 141.41
+    "especializationValue": 141.41,
+    "date": "2026-12-05",
+    "hours": ["08:00", "09:00"]
   },
   {
     "especializationId": "0f40d076-c75d-4b6e-8b71-6f0d42216182",
     "professionalName": "Grazielle Santana",
     "Image": "../../public/assets/GrazielliSantana.jpg",
     "especializationName": "Psicologia",
-    "especializationValue": 141.41
+    "especializationValue": 141.41,
+    "date": "2026-12-05",
+    "hours": ["08:00", "09:00"]
   },
   {
     "especializationId": "50ff2e35-72f3-4f80-8e7a-d93b5158478a",
     "professionalName": "Debora de Almeida",
     "Image": "../../public/assets/Debora de Almeida.jpg",
     "especializationName": "Psicologia",
-    "especializationValue": 141.41
+    "especializationValue": 141.41,
+    "date": "2026-12-05",
+    "hours": ["08:00", "09:00"]
   },
   {
     "especializationId": "3927c815-945a-4b73-a8d9-9b5b654c318c",
     "professionalName": "Gabriella Pereira",
     "Image": "../../public/assets/PSI_Gabriella Pereira Martins.jpg",
     "especializationName": "Psicologia",
-    "especializationValue": 141.41
+    "especializationValue": 141.41,
+    "date": "2026-12-05",
+    "hours": ["08:00", "09:00"]
   },
   {
     "especializationId": "77edb477-2323-4401-8e72-446114963b9c",
     "professionalName": "Amanda Ferreira",
     "Image": "../../public/assets/Amanda_Ferreira.jpg",
     "especializationName": "Psicanalise",
-    "especializationValue": 141.41
+    "especializationValue": 141.41,
+    "date": "2026-12-05",
+    "hours": ["08:00", "09:00"]
   },
   {
     "especializationId": "575536f0-014b-4080-a1ca-499e823b0ea2",
     "professionalName": "Osvaldo de Oliveira",
     "Image": "../../public/assets/Osvaldo_de_Oliveira.png",
     "especializationName": "Psicanalise",
-    "especializationValue": 141.41
+    "especializationValue": 141.41,
+    "date": "2026-12-05",
+    "hours": ["08:00", "09:00"]
   }
   
 ]

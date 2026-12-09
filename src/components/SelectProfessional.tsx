@@ -38,7 +38,7 @@ function SelectProfessional() {
                      </div>                   
                      {showAvailability && (
                         <CalendarSchedule
-                           availability={especialidade.availability ?? []}
+                            especializationId={especialidade.especializationId}
                         />
                      )}
                      <button
