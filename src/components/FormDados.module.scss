@@ -4,6 +4,7 @@ $color-field: #ffffff;
 $color-title: #d77b5e;
 $color-text: #171412;
 $button-color: #401b0e;
+$color-button-secondary: #b96649;
 
 .consult{
   display: flex;
@@ -224,7 +225,7 @@ textarea {
   }
 }
 
-.btn-next {
+.btn-next, .btn-dificulty {
   min-width: 58px;
   padding: 6px 13px;
   border: none;
@@ -263,6 +264,17 @@ textarea {
  font-weight: 600;
 }
 
+.btn-dificulty {
+  background-color: $color-button-secondary;
+  margin-left: 20px;
+  position: relative;
+  bottom: 6.5px;
+  text-decoration: none;
+  &:hover {
+    background-color: darken($color-button-secondary, 8%);
+  }
+}
+
 @media screen and (min-width: 744px) and (max-width: 1440px) {
     .consultform{       
       transform: translateX(15vh);
@@ -298,6 +310,26 @@ textarea {
 
     .question{
       font-weight: 600;
+    }
+
+      .btn-dificulty{
+      margin-top: 10px;
+      position: relative;
+      right: 5vh;
+      font-size: 12px;
+    }
+
+    .btn-next{
+      position: relative;
+      right: 4vh;
+      font-size: 12px;
+    }
+
+    .consult-actions{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
     }
    
 } 

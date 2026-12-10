@@ -1,5 +1,6 @@
 import styles from './FormPagamento.module.scss';
 import { useState, useEffect} from "react";
+import {Link} from 'react-router-dom';
 
 const API_URL = "http://localhost:8080";
 
@@ -239,7 +240,8 @@ function FormPagamento({
 
      <form className={styles.paymentform} onSubmit={handleSubmit}>
        <div className={styles.fieldpatient}>
-          <label className={styles.labelname}>Paciente:</label><span className={styles.patientname}>{patientname || "Carregando nome..."}</span>        
+          <label className={styles.labelname}>Paciente:</label><span className={styles.patientname}>
+            {patientname || "Carregando nome..."}</span>        
             <input
               type="hidden"
               name="patientName"
@@ -353,13 +355,10 @@ function FormPagamento({
               : 'Finalizar Agora'}
           </button>
         
-        <button
-          type="button"
-          className={styles['btn-dificulty']}
-          id="btn-dificulty"
-        >
-          Estou com dificuldades para realizar o pagamento
-        </button>
+          <Link to="https://docs.google.com/forms/d/e/1FAIpQLSeBhY1JEZPk51g2Hsi6PZDGiodNRl4FkuCRj7sFZz1ygmpmBA/viewform?usp=publish-editor"
+            id="btn-dificulty" className={styles['btn-dificulty']} type='button'>
+              Estou com dificuldades para realizar o cadastro
+          </Link>   
       </div>
      </form>
 
