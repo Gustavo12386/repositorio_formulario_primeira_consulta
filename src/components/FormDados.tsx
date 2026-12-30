@@ -21,20 +21,15 @@ function FormDados() {
   const [dateBirth, setDateBirth] = useState("");
   const [ageError, setAgeError] = useState("");
   const [dateSelected, setDateSelected] = useState("");
-  const [hourSelected, setHourSelected] = useState("");
-
+  const [hourSelected, setHourSelected] = useState(""); 
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-
   const [text, setText] = useState('');
-  const limit = 15;
-
-  
+  const limit = 15;    
   const [informationId, setInformationId] =
   useState<string | null>(null);  
-  const[formpayment, setFormpayment] = useState(false);
-
-
+  const [formDados, setFormDados] = useState(true);
+  const [formpayment, setFormpayment] = useState(false);
   const TelMask = (e: ChangeEvent<HTMLInputElement>) => {
       setText(e.target.value);     
   };
@@ -162,6 +157,7 @@ const handleSubmit = async (e) => {
     }
 
     setInformationId(result.id);    
+    setFormDados(false);
     setFormpayment(true);
 
     if (!response.ok) {
@@ -202,12 +198,14 @@ function calculateAge(birthDate: string): number {
 
   return(
     <>
+    {formDados && (
+    <>
     <main className={styles.consult}>
        <header className={styles.consultheader}>
         <h1>Realize sua Primeira Consulta</h1>        
        </header>        
     </main>
-
+  
     <form className={styles.consultform} onSubmit={handleSubmit}>   
     <input
       type="hidden"
@@ -391,11 +389,13 @@ function calculateAge(birthDate: string): number {
           {error}
         </p>
       )}
-
+      <br></br>
       <div className={styles['consult-actions']}>
-        <button type="submit" className={styles['btn-next']}
-        disabled={!!ageError || !dateBirth || loading} onClick={() => setFormpayment(!formpayment)}>
-           {loading ? "Avançando..." : "Avançar"}
+        <button type="submit"
+        className={styles['btn-next']}
+        disabled={!!ageError || !dateBirth || loading}     
+        >
+        {loading ? "Avançando..." : "Avançar"}
         </button>
         <Link to="https://docs.google.com/forms/d/e/1FAIpQLSeBhY1JEZPk51g2Hsi6PZDGiodNRl4FkuCRj7sFZz1ygmpmBA/viewform?usp=publish-editor"
         id="btn-dificulty" className={styles['btn-dificulty']} type='button'>
@@ -403,6 +403,9 @@ function calculateAge(birthDate: string): number {
         </Link>        
       </div>
     </form>
+    </>
+    )}
+    <br></br>
       {formpayment && informationId && (
       <FormPagamento
         informationId={informationId}       

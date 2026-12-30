@@ -57,7 +57,7 @@
     "especializationId": "77edb477-2323-4401-8e72-446114963b9c",
     "professionalName": "Amanda Ferreira",
     "Image": "../../public/assets/Amanda_Ferreira.jpg",
-    "especializationName": "Psicanalise",
+    "especializationName": "Psicologia",
     "especializationValue": 141.41,
     "date": "2026-12-05",
     "hours": ["08:00", "09:00"]
@@ -67,6 +67,24 @@
     "professionalName": "Osvaldo de Oliveira",
     "Image": "../../public/assets/Osvaldo_de_Oliveira.png",
     "especializationName": "Psicanalise",
+    "especializationValue": 141.41,
+    "date": "2026-12-05",
+    "hours": ["08:00", "09:00"]
+  },
+  {
+    "especializationId": "bb73acdf-dd49-4b8c-a149-d144e82a1983",
+    "professionalName": "Layse Ramos",
+    "Image": "../../public/assets/Layse Ramos Santos Silva.jpg",
+    "especializationName": "Psicologia",
+    "especializationValue": 141.41,
+    "date": "2026-12-05",
+    "hours": ["08:00", "09:00"]
+  },
+   {
+    "especializationId": "31faca2e-d07d-4877-aba6-b0a690eea3f3",
+    "professionalName": "Marcela de Santana",
+    "Image": "../../public/assets/Marcela de Santana da Silva.jpg",
+    "especializationName": "Psicologia",
     "especializationValue": 141.41,
     "date": "2026-12-05",
     "hours": ["08:00", "09:00"]
